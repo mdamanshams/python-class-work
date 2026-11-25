@@ -1,0 +1,8 @@
+str=input("Enter a string")
+print(str)
+str1=str.replace("is","was")    #print(str.replace("is","was")
+print(str1)
+print(str.startswith("he"))
+print(str.startswith("she"))
+print(str.endswith("is"))
+print(str.endswith("a"))
