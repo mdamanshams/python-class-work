@@ -1,0 +1,18 @@
+l=[10,20,30]
+print(l)
+l.append(40)
+print(l)
+l.append(50)
+print(l)
+# l.append(60,70)
+# print(l)
+# l.append([60,70]) # here it will create nested list
+# print(l)
+l.extend([60,70])
+print(l)
+l.insert(2,25)
+print(l)
+l.pop()
+print(l)
+l.remove(25)
+print(l)

@@ -1,0 +1,11 @@
+l=[10,20,["shashank","samdesh"],30]
+print(l)
+l1=l.copy()
+print(l)
+print(l1)
+l[2][1]="devops"
+print(l)
+print(l1)
+l[0]=100
+print(l)
+print(l1)

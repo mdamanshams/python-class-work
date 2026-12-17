@@ -1,0 +1,16 @@
+person={
+    "name":"rahul",
+    "age":90,
+    "phnum":{
+        "mob":1122,
+        "land":7788,
+        "addr":{
+            "resi":"thailand",
+            "perm":"zimbu"
+        }
+    }
+}
+print(person)
+print(person["name"])
+print(person["phnum"]["land"])
+print(person["phnum"]["addr"]["resi"])
