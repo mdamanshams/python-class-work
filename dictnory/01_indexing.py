@@ -1,0 +1,34 @@
+import numpy as np
+l=[1,2,3,4,5]
+a=np.array(l)
+print(l)
+print(a[2])
+print(a[-4])
+print(a[-3])
+l1=[
+    [10,20,30],
+    [40,50,60],
+    [70,80,90]
+]
+a1=np.array(l1)
+print(a1[2][1])
+print(a1[1][2])
+print(a1[0][1])
+print(a1[2][0])
+
+l2=[
+    [
+        [10,20,30],
+        [40,50,60]
+    ],
+    [
+        [11,22,33],
+        [44,55,66]
+    ]
+]
+a2=np.array(l2)
+print(a2[1][0][1])
+print(a2[0][0][2])
+print(a2[-1][-2][-1])
+print(a2[-2][-3][-1])
+print(a2.shape)
