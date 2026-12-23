@@ -1,18 +1,1 @@
-aashik
-najis
-najis
-anayat
-ayaan
-faizan
-rehan
-aman
-shams
-amar
-yash
-shahil
-AMAN
-alok
-vinod
-ram
-sita
-gita
+eid,ename,esal101,aashik,10000102,najis,95000
