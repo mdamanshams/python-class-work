@@ -12,3 +12,7 @@ class mobile:
         print("mobile is ready")
         print("with os installed")
 m1=mobile("nokia")
+print(m1.mname)
+print(m1.mname)
+print(m1.o.status)
+m1.o.getos()
